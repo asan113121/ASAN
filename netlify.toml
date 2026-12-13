@@ -1,0 +1,8 @@
+# The site lives in the asan-site/ folder. It is a plain static site (public/)
+# with Netlify Functions, so there is no build command: Netlify installs the
+# npm dependencies from asan-site/package-lock.json and bundles the functions.
+# Headers and function settings are in asan-site/netlify.toml.
+[build]
+  base = "asan-site"
+  publish = "public"
+  functions = "netlify/functions"

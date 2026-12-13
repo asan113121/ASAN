@@ -17,7 +17,7 @@ window.ASAN_CONFIG = {
   email: "asan113121@gmail.com",
 
   // Full Instagram profile URL, e.g. "https://instagram.com/yourhandle". Leave "" until you have it.
-  instagramUrl: "",
+  instagramUrl: "https://instagram.com/asan113121",
 
   // Contact form backend: the Netlify Function in netlify/functions/submit-enquiry.mjs.
   // Leave this as-is. Secrets (email, Telegram, admin password) are set in Netlify, not here.
