@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>ASAN Admin — Leads</title>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- Sign-in -->
+  <main id="loginView" class="login-wrap" hidden>
+    <form id="loginForm" class="panel login" autocomplete="off">
+      <h1>ASAN Admin</h1>
+      <p class="muted">Sign in to view your leads.</p>
+      <label for="pw">Password</label>
+      <input id="pw" type="password" autocomplete="current-password" required>
+      <button class="btn primary" type="submit">Sign in</button>
+      <p id="loginMsg" class="msg" role="alert"></p>
+    </form>
+  </main>
+
+  <!-- Dashboard -->
+  <div id="appView" hidden>
+    <header class="bar">
+      <strong class="brand">ASAN <span>Leads</span></strong>
+      <div class="bar-actions">
+        <a class="btn ghost" href="/api/admin/export">Export CSV</a>
+        <button class="btn ghost" id="logoutBtn" type="button">Sign out</button>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <div class="toolbar">
+        <div class="chips" id="statusChips" role="group" aria-label="Filter by status"></div>
+        <input id="search" type="search" placeholder="Search name, email, phone, message…" aria-label="Search leads">
+      </div>
+      <p id="listMsg" class="msg" role="status"></p>
+      <ul id="leadList" class="leads"></ul>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

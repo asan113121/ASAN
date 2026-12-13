@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: replace the domain with your real site URL
+Sitemap: https://www.example.com/sitemap.xml

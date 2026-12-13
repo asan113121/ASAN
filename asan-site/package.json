@@ -1,0 +1,14 @@
+{
+  "name": "asan-website",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "ASAN studio website with a Netlify Functions backend for enquiries and a lead dashboard.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.12"
+  }
+}
